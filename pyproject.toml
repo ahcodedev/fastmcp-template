@@ -5,7 +5,7 @@ version = "0.1.2"
 requires-python = ">=3.15"
 
 dependencies = [
-    "fastmcp>=4.1.6",
+    "fastmcp>=4.2.6",
 ]
 
 [project.scripts]
@@ -18,16 +18,16 @@ build-backend = "uv_build"
 [dependency-groups]
 dev = [
     "pip-audit>=2.10.1",
-    "prek>=0.5.11",
+    "prek>=0.5.12",
     "pytest",
     "pytest-asyncio>=1.4.1.post1",
     "pytest-cov",
-    "ruff>=0.17.5",
-    "ty>=0.0.107",
+    "ruff>=0.17.6",
+    "ty>=0.0.111",
 ]
 docs = [
     "mkdocstrings[python]>=1.0.8",
-    "zensical>=0.1.0",
+    "zensical>=0.1.3",
 ]
 
 [tool.coverage.run]
